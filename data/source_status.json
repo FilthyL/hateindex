@@ -1,0 +1,98 @@
+{
+  "reddit": {
+    "last_run": "2026-12-12T08:52:52+00:00",
+    "new": 0,
+    "stored": 5674,
+    "ok": true,
+    "error": null,
+    "seconds": 316
+  },
+  "4chan": {
+    "last_run": "2026-12-12T08:52:52+00:00",
+    "new": 1036,
+    "stored": 71300,
+    "ok": true,
+    "error": null,
+    "seconds": 713
+  },
+  "gdelt": {
+    "last_run": "2026-12-12T08:52:52+00:00",
+    "new": 0,
+    "stored": 38,
+    "ok": false,
+    "error": "RuntimeError: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "seconds": 62
+  },
+  "google_news": {
+    "last_run": "2026-12-12T08:52:52+00:00",
+    "new": 146,
+    "stored": 11907,
+    "ok": true,
+    "error": null,
+    "seconds": 246
+  },
+  "hackernews": {
+    "last_run": "2026-12-12T08:52:52+00:00",
+    "new": 0,
+    "stored": 4430,
+    "ok": true,
+    "error": null,
+    "seconds": 25
+  },
+  "mastodon": {
+    "last_run": "2026-12-12T08:52:52+00:00",
+    "new": 112,
+    "stored": 6541,
+    "ok": true,
+    "error": null,
+    "seconds": 241
+  },
+  "bluesky": {
+    "last_run": "2026-12-12T08:52:52+00:00",
+    "new": 67,
+    "stored": 5373,
+    "ok": false,
+    "error": "HTTPError: HTTP Error 403: Forbidden",
+    "seconds": 2
+  },
+  "medium": {
+    "last_run": "2026-12-12T08:52:52+00:00",
+    "new": 30,
+    "stored": 2424,
+    "ok": true,
+    "error": null,
+    "seconds": 11
+  },
+  "wordpress": {
+    "last_run": "2026-12-12T08:52:52+00:00",
+    "new": 54,
+    "stored": 1887,
+    "ok": true,
+    "error": null,
+    "seconds": 32
+  },
+  "youtube": {
+    "last_run": "2026-12-12T08:52:52+00:00",
+    "new": 431,
+    "stored": 58962,
+    "ok": true,
+    "error": null,
+    "seconds": 277
+  },
+  "x": {
+    "last_run": "2026-12-12T08:52:52+00:00",
+    "new": 0,
+    "stored": 0,
+    "ok": false,
+    "error": "RuntimeError: skipped: set X_BEARER_TOKEN to enable",
+    "seconds": 0
+  },
+  "lemmy": {
+    "last_run": "2026-12-12T08:52:52+00:00",
+    "new": 49,
+    "stored": 3908,
+    "ok": true,
+    "error": null,
+    "seconds": 242
+  }
+}
