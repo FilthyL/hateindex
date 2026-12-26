@@ -1,0 +1,98 @@
+{
+  "reddit": {
+    "last_run": "2026-12-26T16:54:34+00:00",
+    "new": 0,
+    "stored": 6520,
+    "ok": false,
+    "error": "no data; unreachable: api.pullpush.io",
+    "seconds": 90
+  },
+  "4chan": {
+    "last_run": "2026-12-26T16:54:34+00:00",
+    "new": 652,
+    "stored": 97682,
+    "ok": true,
+    "error": null,
+    "seconds": 601
+  },
+  "gdelt": {
+    "last_run": "2026-12-26T16:54:34+00:00",
+    "new": 0,
+    "stored": 43,
+    "ok": true,
+    "error": null,
+    "seconds": 61
+  },
+  "google_news": {
+    "last_run": "2026-12-26T16:54:34+00:00",
+    "new": 55,
+    "stored": 15395,
+    "ok": true,
+    "error": null,
+    "seconds": 255
+  },
+  "hackernews": {
+    "last_run": "2026-12-26T16:54:34+00:00",
+    "new": 0,
+    "stored": 4453,
+    "ok": true,
+    "error": null,
+    "seconds": 23
+  },
+  "mastodon": {
+    "last_run": "2026-12-26T16:54:34+00:00",
+    "new": 60,
+    "stored": 8961,
+    "ok": true,
+    "error": null,
+    "seconds": 241
+  },
+  "bluesky": {
+    "last_run": "2026-12-26T16:54:34+00:00",
+    "new": 16,
+    "stored": 6456,
+    "ok": false,
+    "error": "HTTPError: HTTP Error 403: Forbidden",
+    "seconds": 2
+  },
+  "medium": {
+    "last_run": "2026-12-26T16:54:34+00:00",
+    "new": 21,
+    "stored": 3449,
+    "ok": true,
+    "error": null,
+    "seconds": 12
+  },
+  "wordpress": {
+    "last_run": "2026-12-26T16:54:34+00:00",
+    "new": 18,
+    "stored": 2490,
+    "ok": true,
+    "error": null,
+    "seconds": 34
+  },
+  "youtube": {
+    "last_run": "2026-12-26T16:54:34+00:00",
+    "new": 308,
+    "stored": 75104,
+    "ok": true,
+    "error": null,
+    "seconds": 261
+  },
+  "x": {
+    "last_run": "2026-12-26T16:54:34+00:00",
+    "new": 0,
+    "stored": 0,
+    "ok": false,
+    "error": "RuntimeError: skipped: set X_BEARER_TOKEN to enable",
+    "seconds": 0
+  },
+  "lemmy": {
+    "last_run": "2026-12-26T16:54:34+00:00",
+    "new": 23,
+    "stored": 5199,
+    "ok": true,
+    "error": null,
+    "seconds": 242
+  }
+}
